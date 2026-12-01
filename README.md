@@ -87,6 +87,10 @@ One JSON object per video, compatible with LangChain `Document(**record)`:
 
 `page_content` holds the transcript only; title and description travel in `metadata`.
 
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).
+
 ## Environment
 
 Every Python command runs inside the project environment. `scripts/env.sh` prints the interpreter; `make env` creates it. See [AGENTS.md](AGENTS.md).

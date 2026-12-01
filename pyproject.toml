@@ -7,6 +7,8 @@ name = "ytvtrans"
 dynamic = ["version"]
 description = "Transcribes YouTube videos into JSON Lines with faster-whisper"
 readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
   "faster-whisper>=1.2.1",
